@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 312" width="1120" height="312" role="img" aria-label="Report summary. eJPT and HTB CPTS certified.">
+<defs><clipPath id="frame"><rect x="1" y="1" width="1118" height="310" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+  <rect width="1120" height="312" fill="#111821"/>
+  <rect width="1120" height="46" fill="#17212e"/>
+  <path d="M0 46h1120" stroke="#263545"/>
+  <circle cx="29" cy="23" r="7" fill="#ff6066"/><circle cx="53" cy="23" r="7" fill="#ffbf29"/><circle cx="77" cy="23" r="7" fill="#27c83f"/>
+  <text x="560" y="29" text-anchor="middle" fill="#91a8bc" font-family="Consolas,monospace" font-size="15">report.txt</text>
+  <g font-family="Consolas,monospace">
+<text x="39" y="98" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">SUBJECT</text>
+<text x="236" y="98" fill="#e6eff9" font-size="17">Imad Alvi (Xmyronn), Independent Security Researcher</text>
+<text x="39" y="135" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">BACKGROUND</text>
+<text x="236" y="135" fill="#e6eff9" font-size="17">B.Tech CSE (Cybersecurity), Osmania University</text>
+<text x="39" y="172" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">CREDENTIALS</text>
+<text x="236" y="172" fill="#e6eff9" font-size="17">eJPT certified  |  HTB CPTS certified</text>
+<text x="39" y="209" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">SCOPE</text>
+<text x="236" y="209" fill="#e6eff9" font-size="17">Open-source PHP applications, web application security</text>
+<text x="39" y="246" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">RESULT</text>
+<text x="236" y="246" fill="#e6eff9" font-size="17">20 CVEs published (CVE-2026-6182 to CVE-2026-11518)</text>
+<text x="39" y="283" fill="#29f5aa" font-size="15" font-weight="700" letter-spacing="2">BASE</text>
+<text x="236" y="283" fill="#e6eff9" font-size="17">Riyadh, Saudi Arabia</text>
+  </g>
+</g>
+<rect x="1" y="1" width="1118" height="310" rx="20" fill="none" stroke="#263545" stroke-width="2"/>
+</svg>
