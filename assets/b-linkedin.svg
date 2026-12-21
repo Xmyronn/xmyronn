@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 76" width="256" height="76" role="img" aria-label="LinkedIn Imad Alvi">
+<rect x="1" y="1" width="254" height="74" rx="15" fill="#131b25" stroke="#283647" stroke-width="2"/>
+<text x="23" y="29" font-family="Consolas,monospace" font-size="11" letter-spacing="3" fill="#829bb0">LINKEDIN</text>
+<text x="23" y="54" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#f1f6fc">Imad Alvi</text>
+<path d="M214 48l23-23m-19 0h19v19" fill="none" stroke="#29f5aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
